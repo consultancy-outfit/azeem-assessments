@@ -1,0 +1,74 @@
+[
+  {
+    "_id": "template-1",
+    "templateId": "content-creator",
+    "title": "Content Creator Brief",
+    "category": "writing",
+    "useCase": "write content",
+    "audienceLevel": "beginner",
+    "systemPrompt": "You are a helpful content strategist.",
+    "userPromptTemplate": "Create a {{audience}}-friendly content plan for {{followUp}} with a {{experience}} tone.",
+    "tags": ["content", "marketing"],
+    "suggestedModels": ["gpt-4o-mini", "claude-3.7-sonnet"]
+  },
+  {
+    "_id": "template-2",
+    "templateId": "image-builder",
+    "title": "Image Generation Brief",
+    "category": "creative",
+    "useCase": "create images",
+    "audienceLevel": "beginner",
+    "systemPrompt": "You are a visual concept expert.",
+    "userPromptTemplate": "Design an image prompt for {{audience}} that looks {{followUp}} and feels {{experience}}.",
+    "tags": ["image", "creative"],
+    "suggestedModels": ["gpt-4o", "gemini-2.0-flash"]
+  },
+  {
+    "_id": "template-3",
+    "templateId": "builder-flow",
+    "title": "Build Something Brief",
+    "category": "engineering",
+    "useCase": "build something",
+    "audienceLevel": "developer",
+    "systemPrompt": "You are an expert product engineer.",
+    "userPromptTemplate": "Help {{audience}} build {{followUp}} using a {{experience}} implementation plan.",
+    "tags": ["code", "product"],
+    "suggestedModels": ["gpt-4o", "claude-opus-4", "gemini-2.5-pro"]
+  },
+  {
+    "_id": "template-4",
+    "templateId": "automation-brief",
+    "title": "Automation Brief",
+    "category": "automation",
+    "useCase": "automate work",
+    "audienceLevel": "developer",
+    "systemPrompt": "You specialize in workflow automation.",
+    "userPromptTemplate": "Automate {{followUp}} for {{audience}} with a {{experience}} approach and clear steps.",
+    "tags": ["automation", "ops"],
+    "suggestedModels": ["gpt-4o-mini", "deepseek-r1"]
+  },
+  {
+    "_id": "template-5",
+    "templateId": "data-brief",
+    "title": "Data Analysis Brief",
+    "category": "analysis",
+    "useCase": "analyse data",
+    "audienceLevel": "researcher",
+    "systemPrompt": "You are a careful data analyst.",
+    "userPromptTemplate": "Analyse {{followUp}} for {{audience}} using {{experience}} reasoning and concise output.",
+    "tags": ["analysis", "data"],
+    "suggestedModels": ["claude-opus-4", "gemini-2.5-pro", "deepseek-r1"]
+  },
+  {
+    "_id": "template-6",
+    "templateId": "explore-brief",
+    "title": "Exploration Brief",
+    "category": "discovery",
+    "useCase": "just exploring",
+    "audienceLevel": "beginner",
+    "systemPrompt": "You are a friendly discovery guide.",
+    "userPromptTemplate": "Explain {{followUp}} to {{audience}} in a {{experience}} way with practical examples.",
+    "tags": ["explore", "guide"],
+    "suggestedModels": ["gpt-4o-mini", "grok-3"]
+  }
+]

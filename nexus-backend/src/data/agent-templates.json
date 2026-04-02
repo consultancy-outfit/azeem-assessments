@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "agent-template-1",
+    "templateId": "research-agent",
+    "title": "Research Agent",
+    "description": "Collects context, summarizes sources, and prepares next steps.",
+    "icon": "search",
+    "suggestedModels": ["claude-opus-4", "gemini-2.5-pro"],
+    "tools": ["web search", "memory"]
+  },
+  {
+    "_id": "agent-template-2",
+    "templateId": "support-agent",
+    "title": "Customer Support",
+    "description": "Helps draft replies, triage issues, and maintain a friendly tone.",
+    "icon": "message-square",
+    "suggestedModels": ["gpt-4o-mini", "claude-3.7-sonnet"],
+    "tools": ["memory", "email"]
+  },
+  {
+    "_id": "agent-template-3",
+    "templateId": "code-review-agent",
+    "title": "Code Review",
+    "description": "Reviews code, spots issues, and suggests concrete improvements.",
+    "icon": "code",
+    "suggestedModels": ["gpt-4o", "deepseek-r1"],
+    "tools": ["file upload", "memory"]
+  },
+  {
+    "_id": "agent-template-4",
+    "templateId": "data-agent",
+    "title": "Data Analysis",
+    "description": "Analyzes datasets and explains insights in plain language.",
+    "icon": "bar-chart-3",
+    "suggestedModels": ["gemini-2.5-pro", "claude-opus-4"],
+    "tools": ["database", "memory"]
+  }
+]

@@ -1,7 +1,5 @@
 # Dependencies
 node_modules/
-nexus-frontend/node_modules/
-nexus-backend/node_modules/
 **/node_modules/
 
 # Build output
@@ -72,3 +70,6 @@ Thumbs.db
 
 # Diagnostic reports
 report.*.*.*.*.json
+
+# Local Git metadata backups
+**/.git.backup/
