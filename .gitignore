@@ -1,0 +1,74 @@
+# Dependencies
+node_modules/
+nexus-frontend/node_modules/
+nexus-backend/node_modules/
+**/node_modules/
+
+# Build output
+.next/
+**/.next/
+dist/
+**/dist/
+build/
+**/build/
+out/
+**/out/
+coverage/
+**/coverage/
+.nyc_output/
+**/.nyc_output/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env*.example
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+lerna-debug.log*
+pids/
+*.pid
+*.pid.lock
+*.seed
+
+# Package manager and TypeScript caches
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+*.tsbuildinfo
+next-env.d.ts
+
+# Deployment and local tooling
+.vercel/
+.temp/
+.tmp/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-workspace
+.project
+.classpath
+.settings/
+.c9/
+*.launch
+
+# Diagnostic reports
+report.*.*.*.*.json

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "research-agent",
+    "title": "Research Agent",
+    "modelId": "gemini-2.5-pro",
+    "description": "Scans, compares, and summarizes complex topics.",
+    "tools": ["web", "memory"]
+  },
+  {
+    "id": "support-agent",
+    "title": "Customer Support",
+    "modelId": "gpt-4o",
+    "description": "Drafts friendly, reliable support replies.",
+    "tools": ["memory", "email"]
+  },
+  {
+    "id": "code-review-agent",
+    "title": "Code Review",
+    "modelId": "claude-opus-4",
+    "description": "Reviews pull requests and surfaces risks.",
+    "tools": ["memory", "repo"]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "templateId": "content-brief",
+    "title": "Content Brief",
+    "category": "writing",
+    "useCase": "write",
+    "systemPrompt": "You are a structured writing assistant that produces clear, practical drafts.",
+    "userPromptTemplate": "Create a {{outputType}} for {{audience}} about {{topic}} in a {{tone}} tone.",
+    "tags": ["writing", "marketing", "brief"],
+    "suggestedModels": ["gpt-4o", "claude-opus-4"]
+  },
+  {
+    "templateId": "code-plan",
+    "title": "Code Plan",
+    "category": "build",
+    "useCase": "build",
+    "systemPrompt": "You are a senior product engineer who creates actionable implementation plans.",
+    "userPromptTemplate": "Design a step-by-step plan for {{topic}} using {{stack}} for {{audience}}.",
+    "tags": ["code", "architecture", "planning"],
+    "suggestedModels": ["claude-opus-4", "gpt-4o"]
+  },
+  {
+    "templateId": "data-analysis",
+    "title": "Data Analysis",
+    "category": "analysis",
+    "useCase": "analyze",
+    "systemPrompt": "You are a crisp analyst who turns messy findings into decisions.",
+    "userPromptTemplate": "Analyze {{dataset}} for {{audience}} and summarize the main patterns, risks, and next steps.",
+    "tags": ["analysis", "insights", "report"],
+    "suggestedModels": ["gemini-2.5-pro", "gpt-4o"]
+  }
+]
